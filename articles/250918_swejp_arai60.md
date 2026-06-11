@@ -1,11 +1,3 @@
----
-title: "ソフトウェアエンジニアリング協会のコーディング練習会に参加した"
-emoji: "🔖"
-type: "tech"
-topics: ["leetcode"]
-published: true
----
-
 ## 背景
 
 2025 年 5 月から 7 月末にかけて、[一般社団法人ソフトウェアエンジニアリング協会](https://www.swe.or.jp/) のコーディング練習会に参加して [Arai 60](https://1kohei1.com/leetcode/) を解いた。
