@@ -29,8 +29,17 @@
 学校の勉強が割と楽しかったので、本格的なプログラミングなどには取り組んでいませんでした。
 コンピュータは好きでしたが、相対的に文系科目の方で高得点を取りがちだったので、深く考えずに文系を選びました。
 
-当時は法律や経済にも特に興味がなかったので文学部に進学しました。とはいえ文学にも興味がなかったので、唯一コンピュータとか数字とかに多少縁がありそうだった心理学専攻を選びました。
-これがとても楽しくて、卒論は特に要求されていないけど英語で書いてみたり、海外の査読付き論文を出したり、先輩の実験を手伝ったりしました (とはいえ学部生なので先生におんぶに抱っこでしたが - この先生には結婚式のスピーチまでしていただいたので今も感謝しています)。
+当時は法律や経済にも特に興味がなかったので文学部に進学しました。とはいえ文学にも興味がなかったので、唯一コンピュータとか数字とかに多少縁がありそうだった心理学専攻 (認知心理学・神経心理学) を選びました。
+これがとても楽しくて、卒論は特に要求されていないけど英語で書いてみたり、海外の査読付き論文を出したり、先輩の実験を手伝ったりしました。とはいえ学部生なので先生におんぶに抱っこでしたが - この先生には結婚式のスピーチまでしていただいたので今も感謝しています。
+
+[Cognitive Psyhology](https://en.wikipedia.org/wiki/Cognitive_psychology)
+
+> Cognitive psychology is the scientific study of human mental processes such as attention, language use, memory, perception, problem solving, creativity, and reasoning.
+
+
+[Neuropsychology](https://en.wikipedia.org/wiki/Neuropsychology)
+
+> Neuropsychology is a branch of psychology concerned with how a person's cognition and behavior are related to the brain and the rest of the nervous system.
 
 大学院に進んで研究者になろうかとも思いましたが、Google からオファーをもらったので入社することにしました。
 
