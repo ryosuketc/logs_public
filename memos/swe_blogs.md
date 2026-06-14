@@ -13,7 +13,7 @@
 *   [Twitter で医師を拾ってきて Google のソフトウェアエンジニアにするだけの簡単なお仕事](https://nuc.hatenadiary.org/entry/2021/03/31)
 *   [Twitter で医師が拾われて Google のソフトウェアエンジニアになって 3 年半が過ぎました](https://nodchip.hatenadiary.org/entry/2023/03/03/205125)
 *   [スタートラインに立つためにはどうするのか](https://docs.google.com/presentation/d/1Ny4kmHE2FZMI0AuPxImokweGoAE73RAGivjDJg0kG80/edit?usp=sharing)
-*   [教え方を教える: ソフトウェアエンジニアリングと中学受験](https://nuc.hatenadiary.org/entry/2025/11/29/))
+*   [教え方を教える: ソフトウェアエンジニアリングと中学受験](https://nuc.hatenadiary.org/entry/2025/11/29/)
 *   [コーディング練習会典型コメント集(一般社団法人ソフトウェアエンジニアリング協会)](https://docs.google.com/document/d/11HV35ADPo9QxJOpJQ24FcZvtvioli770WWdZZDaLOfg/edit?tab=t.0)
 *   [コーディング練習会参加マニュアル(一般社団法人ソフトウェアエンジニアリング協会)](https://docs.google.com/document/d/1bjbOSs-Ac0G_cjVzJ2Qd8URoU_0BNirZ8utS3CUAeLE/edit?tab=t.0)
 *   [競技プログラミングとエンジョイと誠実さ](https://zenn.dev/339/articles/3ec0e1e184ba56)
