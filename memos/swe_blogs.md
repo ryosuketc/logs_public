@@ -21,3 +21,9 @@
 ## Misc
 
 *   [チームにいると頼りになるソフトウェアエンジニア](https://nhiroki.jp/2021/04/30/reliable-software-engineers)
+
+## Readlist (read it later)
+
+*   [Re: NginxとApacheって何が違うの？？ - inductor's blog](https://blog.inductor.me/entry/2022/05/31/150707)
+*   [カーネルハッカー・小崎資広の「コードを読む技術」 | サイボウズ式](https://cybozushiki.cybozu.co.jp/articles/m000316.html#chapter5)
+*   [LectureCurriculum2025.pdf](https://www.is.s.u-tokyo.ac.jp/files/2025/LectureCurriculum2025.pdf)
